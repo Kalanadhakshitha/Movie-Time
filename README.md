@@ -96,4 +96,8 @@ npm run dev
 Frontend will run on: http://localhost:5173
 
 📸 Screenshots
-```
+<img width="1920" height="1080" alt="MovieT3" src="https://github.com/user-attachments/assets/d250cd79-45d0-4e7d-8205-47f869eb3ef1" />
+<img width="1920" height="1080" alt="MovieT2" src="https://github.com/user-attachments/assets/d29eec6f-cbe9-4be7-9214-9bce447d788d" />
+<img width="1920" height="1080" alt="MovieT1" src="https://github.com/user-attachments/assets/b35e2290-75f1-4b3e-9d51-0b95bc0c5eda" />
+<img width="1920" height="1080" alt="MovieT4" src="https://github.com/user-attachments/assets/3d511894-742a-40e7-bcb8-935b25d2d0ea" />
+
